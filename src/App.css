@@ -1,0 +1,364 @@
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.calculator-container {
+  width: 100%;
+  max-width: 1050px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px rgba(15, 23, 42, 0.06);
+}
+
+/* Header */
+
+.calculator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.calculator-header h1 {
+  font-size: 30px;
+  color: #172554;
+  margin: 10px 0;
+}
+
+.calculator-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.header-icon {
+  width: 55px;
+  height: 55px;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Main Layout */
+
+.calculator-content {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 35px;
+}
+
+.input-section h2,
+.result-section h2 {
+  font-size: 20px;
+  color: #172554;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 10px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #172554;
+  outline: none;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Buttons */
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.calculate-btn {
+  flex: 1;
+  padding: 15px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.calculate-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.reset-btn {
+  padding: 15px 22px;
+  background: #ffffff;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background: #f1f5f9;
+}
+
+.input-note {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 15px;
+}
+
+/* Validation */
+
+.error-message {
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* Results */
+
+.result-section {
+  background: #f8fafc;
+  padding: 28px;
+  border-radius: 14px;
+}
+
+.emi-card {
+  background: #eff6ff;
+  padding: 23px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.emi-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.emi-card h1 {
+  color: #2563eb;
+  font-size: 30px;
+  overflow-wrap: anywhere;
+}
+
+.emi-card span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.result-item span {
+  color: #64748b;
+}
+
+.result-item strong {
+  color: #172554;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Payment Breakdown */
+
+.breakdown-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.breakdown-section h3 {
+  color: #172554;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.chart-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.donut-chart {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chart-center {
+  width: 112px;
+  height: 112px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.chart-center strong {
+  font-size: 23px;
+  color: #172554;
+}
+
+.chart-center span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.legend-item strong {
+  margin-left: auto;
+  color: #172554;
+}
+
+.legend-color {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+}
+
+.principal-color {
+  background: #2563eb;
+}
+
+.interest-color {
+  background: #f59e0b;
+}
+
+.tenure-info {
+  margin-top: 15px;
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Footer */
+
+.calculator-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 30px;
+  padding-top: 20px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 750px) {
+  .app {
+    padding: 20px 12px;
+  }
+
+  .calculator-container {
+    padding: 23px 18px;
+  }
+
+  .calculator-content {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .calculator-header h1 {
+    font-size: 24px;
+  }
+
+  .header-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 23px;
+  }
+
+  .result-section {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .calculator-header h1 {
+    font-size: 21px;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .calculator-footer {
+    flex-direction: column;
+  }
+
+  .emi-card h1 {
+    font-size: 25px;
+  }
+}
